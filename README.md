@@ -1,4 +1,4 @@
-# Python Programming Practice 🐍
+# Python Programming Practice 📝
 
 Welcome to my Python Programming Practice repository!
 
